@@ -2226,4 +2226,11 @@
 		<try>moxie</try>
 	</wordle>
 
+	<wordle date="2026-11-14" number="1974" score="4" word="randy">
+		<try>cater</try>
+		<try>rabid</try>
+		<try>rando</try>
+		<try>randy</try>
+	</wordle>
+
 </wordles>
