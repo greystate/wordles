@@ -2233,4 +2233,10 @@
 		<try>randy</try>
 	</wordle>
 
+	<wordle date="2026-11-15" number="1975" score="3" word="snark">
+		<try>bland</try>
+		<try>snare</try>
+		<try>snark</try>
+	</wordle>
+
 </wordles>
