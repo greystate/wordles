@@ -2239,4 +2239,19 @@
 		<try>snark</try>
 	</wordle>
 
+	<wordle date="2026-11-16" number="1976" score="5" word="drawl">
+		<try>price</try>
+		<try>grout</try>
+		<try>brand</try>
+		<try>drama</try>
+		<try>drawl</try>
+	</wordle>
+
+	<wordle date="2026-11-17" number="1977" score="4" word="roast">
+		<try>flick</try>
+		<try>power</try>
+		<try>roost</try>
+		<try>roast</try>
+	</wordle>
+
 </wordles>
