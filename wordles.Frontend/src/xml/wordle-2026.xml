@@ -2254,4 +2254,11 @@
 		<try>roast</try>
 	</wordle>
 
+	<wordle date="2026-11-18" number="1978" score="4" word="blurt">
+		<try>flush</try>
+		<try>plumb</try>
+		<try>blunt</try>
+		<try>blurt</try>
+	</wordle>
+
 </wordles>
