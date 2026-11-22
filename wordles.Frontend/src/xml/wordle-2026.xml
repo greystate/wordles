@@ -2261,4 +2261,30 @@
 		<try>blurt</try>
 	</wordle>
 
+	<wordle date="2026-11-19" number="1979" score="3" word="clout">
+		<try>bland</try>
+		<try>slurp</try>
+		<try>clout</try>
+	</wordle>
+
+	<wordle date="2026-11-20" number="1980" score="4" word="arose">
+		<try>parse</try>
+		<try>erase</try>
+		<try>arise</try>
+		<try>arose</try>
+	</wordle>
+
+	<wordle date="2026-11-21" number="1981" score="4" word="stent">
+		<try>chimp</try>
+		<try>tread</try>
+		<try>sweet</try>
+		<try>stent</try>
+	</wordle>
+
+	<wordle date="2026-11-22" number="1982" score="3" word="upend">
+		<try>spare</try>
+		<try>epoch</try>
+		<try>upend</try>
+	</wordle>
+
 </wordles>
