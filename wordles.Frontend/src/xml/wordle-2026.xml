@@ -2295,4 +2295,10 @@
 		<try>filth</try>
 	</wordle>
 
+	<wordle date="2026-11-24" number="1984" score="3" word="sneer">
+		<try>brand</try>
+		<try>runes</try>
+		<try>sneer</try>
+	</wordle>
+
 </wordles>
