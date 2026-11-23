@@ -2287,4 +2287,12 @@
 		<try>upend</try>
 	</wordle>
 
+	<wordle date="2026-11-23" number="1983" score="5" word="filth">
+		<try>spray</try>
+		<try>mould</try>
+		<try>cline</try>
+		<try>light</try>
+		<try>filth</try>
+	</wordle>
+
 </wordles>
