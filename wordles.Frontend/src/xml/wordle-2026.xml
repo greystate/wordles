@@ -2301,4 +2301,17 @@
 		<try>sneer</try>
 	</wordle>
 
+	<wordle date="2026-11-25" number="1985" score="4" word="spicy">
+		<try>point</try>
+		<try>spike</try>
+		<try>spill</try>
+		<try>spicy</try>
+	</wordle>
+
+	<wordle date="2026-11-26" number="1986" score="3" word="tense">
+		<try>quest</try>
+		<try>terse</try>
+		<try>tense</try>
+	</wordle>
+
 </wordles>
