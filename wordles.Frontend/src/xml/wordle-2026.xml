@@ -2314,4 +2314,26 @@
 		<try>tense</try>
 	</wordle>
 
+	<wordle date="2026-11-27" number="1987" score="5" word="sheaf">
+		<try>union</try>
+		<try>reads</try>
+		<try>easel</try>
+		<try>phase</try>
+		<try>sheaf</try>
+	</wordle>
+
+	<wordle date="2026-11-28" number="1988" score="5" word="woozy">
+		<try>spoil</try>
+		<try>broad</try>
+		<try>evoke</try>
+		<try>tooth</try>
+		<try>woozy</try>
+	</wordle>
+
+	<wordle date="2026-11-29" number="1989" score="3" word="peony">
+		<try>slant</try>
+		<try>prone</try>
+		<try>peony</try>
+	</wordle>
+
 </wordles>
