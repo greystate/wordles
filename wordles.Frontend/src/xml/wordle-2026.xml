@@ -2336,4 +2336,10 @@
 		<try>peony</try>
 	</wordle>
 
+	<wordle date="2026-11-30" number="1990" score="3" word="worth">
+		<try>prank</try>
+		<try>short</try>
+		<try>worth</try>
+	</wordle>
+
 </wordles>
