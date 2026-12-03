@@ -2342,4 +2342,25 @@
 		<try>worth</try>
 	</wordle>
 
+	<wordle date="2026-12-01" number="1991" score="5" word="sauce">
+		<try>turbo</try>
+		<try>flush</try>
+		<try>spunk</try>
+		<try>saucy</try>
+		<try>sauce</try>
+	</wordle>
+
+	<wordle date="2026-12-02" number="1992" score="4" word="dorky">
+		<try>ploys</try>
+		<try>youth</try>
+		<try>corky</try>
+		<try>dorky</try>
+	</wordle>
+
+	<wordle date="2026-12-03" number="1993" score="3" word="radar">
+		<try>prime</try>
+		<try>rusty</try>
+		<try>radar</try>
+	</wordle>
+
 </wordles>
