@@ -2363,4 +2363,11 @@
 		<try>radar</try>
 	</wordle>
 
+	<wordle date="2026-12-04" number="1994" score="4" word="fight">
+		<try>moray</try>
+		<try>pines</try>
+		<try>civil</try>
+		<try>fight</try>
+	</wordle>
+
 </wordles>
