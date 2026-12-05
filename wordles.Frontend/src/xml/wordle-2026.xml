@@ -2370,4 +2370,12 @@
 		<try>fight</try>
 	</wordle>
 
+	<wordle date="2026-12-05" number="1995" score="5" word="cress">
+		<try>years</try>
+		<try>lures</try>
+		<try>wrens</try>
+		<try>dress</try>
+		<try>cress</try>
+	</wordle>
+
 </wordles>
