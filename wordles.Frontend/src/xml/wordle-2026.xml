@@ -2378,4 +2378,12 @@
 		<try>cress</try>
 	</wordle>
 
+	<wordle date="2026-12-06" number="1996" score="5" word="rally">
+		<try>peace</try>
+		<try>audio</try>
+		<try>tanks</try>
+		<try>baggy</try>
+		<try>rally</try>
+	</wordle>
+
 </wordles>
