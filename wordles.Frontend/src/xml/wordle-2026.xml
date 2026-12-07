@@ -2386,4 +2386,12 @@
 		<try>rally</try>
 	</wordle>
 
+	<wordle date="2026-12-07" number="1997" score="5" word="diode">
+		<try>plain</try>
+		<try>trick</try>
+		<try>fishy</try>
+		<try>mixed</try>
+		<try>diode</try>
+	</wordle>
+
 </wordles>
