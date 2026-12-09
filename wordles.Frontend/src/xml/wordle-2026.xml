@@ -2408,4 +2408,15 @@
 		<try>quiet</try>
 	</wordle>
 
+	<!--  ⬆️ Streak of 96 😭 -->
+
+	<wordle date="2026-12-10" number="2000" score="0" word="sappy">
+		<try>swear</try>
+		<try>satin</try>
+		<try>salsa</try>
+		<try>savoy</try>
+		<try>saucy</try>
+		<try>saggy</try>
+	</wordle>
+
 </wordles>
