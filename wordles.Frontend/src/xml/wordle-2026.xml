@@ -2394,4 +2394,18 @@
 		<try>diode</try>
 	</wordle>
 
+	<wordle date="2026-12-08" number="1998" score="4" word="smoky">
+		<try>price</try>
+		<try>loafs</try>
+		<try>showy</try>
+		<try>smoky</try>
+	</wordle>
+
+	<wordle date="2026-12-09" number="1999" score="4" word="quiet">
+		<try>blunt</try>
+		<try>shout</try>
+		<try>audit</try>
+		<try>quiet</try>
+	</wordle>
+
 </wordles>
