@@ -2419,4 +2419,12 @@
 		<try>saggy</try>
 	</wordle>
 
+	<wordle date="2026-12-11" number="2001" score="5" word="zilch">
+		<try>opera</try>
+		<try>build</try>
+		<try>licks</try>
+		<try>civil</try>
+		<try>zilch</try>
+	</wordle>
+
 </wordles>
