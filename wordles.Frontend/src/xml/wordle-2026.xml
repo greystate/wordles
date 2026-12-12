@@ -2427,4 +2427,12 @@
 		<try>zilch</try>
 	</wordle>
 
+	<wordle date="2026-12-12" number="2002" score="5" word="agave">
+		<try>proud</try>
+		<try>sweat</try>
+		<try>camel</try>
+		<try>beany</try>
+		<try>agave</try>
+	</wordle>
+
 </wordles>
