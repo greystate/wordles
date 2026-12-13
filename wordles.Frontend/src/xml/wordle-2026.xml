@@ -2435,4 +2435,12 @@
 		<try>agave</try>
 	</wordle>
 
+	<wordle date="2026-12-13" number="2003" score="5" word="remap">
+		<try>pound</try>
+		<try>apply</try>
+		<try>traps</try>
+		<try>caper</try>
+		<try>remap</try>
+	</wordle>
+
 </wordles>
