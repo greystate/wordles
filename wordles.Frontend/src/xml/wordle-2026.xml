@@ -2443,4 +2443,10 @@
 		<try>remap</try>
 	</wordle>
 
+	<wordle date="2026-12-14" number="2004" score="3" word="vista">
+		<try>steam</try>
+		<try>waist</try>
+		<try>vista</try>
+	</wordle>
+
 </wordles>
