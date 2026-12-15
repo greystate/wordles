@@ -2449,4 +2449,11 @@
 		<try>vista</try>
 	</wordle>
 
+	<wordle date="2026-12-15" number="2005" score="4" word="afire">
+		<try>crave</try>
+		<try>sabre</try>
+		<try>afore</try>
+		<try>afire</try>
+	</wordle>
+
 </wordles>
