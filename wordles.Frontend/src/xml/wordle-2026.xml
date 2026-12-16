@@ -2456,4 +2456,12 @@
 		<try>afire</try>
 	</wordle>
 
+	<wordle date="2026-12-16" number="2006" score="5" word="layup">
+		<try>broad</try>
+		<try>awake</try>
+		<try>plant</try>
+		<try>lamps</try>
+		<try>layup</try>
+	</wordle>
+
 </wordles>
