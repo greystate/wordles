@@ -2464,4 +2464,11 @@
 		<try>layup</try>
 	</wordle>
 
+	<wordle date="2026-12-17" number="2007" score="4" word="vroom">
+		<try>stark</try>
+		<try>relic</try>
+		<try>juror</try>
+		<try>vroom</try>
+	</wordle>
+
 </wordles>
