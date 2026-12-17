@@ -2471,4 +2471,9 @@
 		<try>vroom</try>
 	</wordle>
 
+	<wordle date="2026-12-18" number="2008" score="2" word="tread">
+		<try>tough</try>
+		<try>tread</try>
+	</wordle>
+
 </wordles>
