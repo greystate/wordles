@@ -2476,4 +2476,18 @@
 		<try>tread</try>
 	</wordle>
 
+	<wordle date="2026-12-19" number="2009" score="4" word="stuck">
+		<try>cargo</try>
+		<try>lucid</try>
+		<try>scums</try>
+		<try>stuck</try>
+	</wordle>
+
+	<wordle date="2026-12-20" number="2010" score="4" word="nexus">
+		<try>weary</try>
+		<try>sense</try>
+		<try>peons</try>
+		<try>nexus</try>
+	</wordle>
+
 </wordles>
