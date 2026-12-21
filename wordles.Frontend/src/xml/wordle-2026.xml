@@ -2490,4 +2490,17 @@
 		<try>nexus</try>
 	</wordle>
 
+	<wordle date="2026-12-21" number="2011" score="2" word="flush">
+		<try>found</try>
+		<try>flush</try>
+	</wordle>
+
+	<wordle date="2026-12-22" number="2012" score="5" word="dozen">
+		<try>cores</try>
+		<try>novel</try>
+		<try>women</try>
+		<try>boxen</try>
+		<try>dozen</try>
+	</wordle>
+
 </wordles>
