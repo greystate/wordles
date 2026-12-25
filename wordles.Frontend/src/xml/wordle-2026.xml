@@ -2503,4 +2503,25 @@
 		<try>dozen</try>
 	</wordle>
 
+	<wordle date="2026-12-23" number="2013" score="4" word="hedge">
+		<try>sharp</try>
+		<try>humid</try>
+		<try>howdy</try>
+		<try>hedge</try>
+	</wordle>
+
+	<wordle date="2026-12-24" number="2014" score="5" word="abode">
+		<try>spray</try>
+		<try>clang</try>
+		<try>bathe</try>
+		<try>adobe</try>
+		<try>abode</try>
+	</wordle>
+
+	<wordle date="2026-12-25" number="2015" score="3" word="swift">
+		<try>gifts</try>
+		<try>stiff</try>
+		<try>swift</try>
+	</wordle>
+
 </wordles>
