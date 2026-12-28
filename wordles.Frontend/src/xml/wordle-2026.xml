@@ -2524,4 +2524,30 @@
 		<try>swift</try>
 	</wordle>
 
+	<wordle date="2026-12-26" number="2016" score="4" word="react">
+		<try>audio</try>
+		<try>stark</try>
+		<try>trace</try>
+		<try>react</try>
+	</wordle>
+
+	<wordle date="2026-12-27" number="2017" score="3" word="guilt">
+		<try>solar</try>
+		<try>linty</try>
+		<try>guilt</try>
+	</wordle>
+
+	<wordle date="2026-12-28" number="2018" score="3" word="sleet">
+		<try>birth</try>
+		<try>teals</try>
+		<try>sleet</try>
+	</wordle>
+
+	<wordle date="2026-12-29" number="2019" score="3" word="imply">
+		<try>strap</try>
+		<try>plumb</try>
+		<try>imply</try>
+	</wordle>
+
+
 </wordles>
