@@ -2549,5 +2549,10 @@
 		<try>imply</try>
 	</wordle>
 
+	<wordle date="2026-12-30" number="2020" score="3" word="timid">
+		<try>slang</try>
+		<try>overt</try>
+		<try>timid</try>
+	</wordle>
 
 </wordles>
