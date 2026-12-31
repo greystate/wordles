@@ -2555,4 +2555,11 @@
 		<try>timid</try>
 	</wordle>
 
+	<wordle date="2026-12-31" number="2021" score="4" word="shiny">
+		<try>crash</try>
+		<try>shift</try>
+		<try>shill</try>
+		<try>shiny</try>
+	</wordle>
+
 </wordles>
